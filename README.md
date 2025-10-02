@@ -17,8 +17,7 @@ Welcome to my GitHub profile! 🚀
 ## 🚀 My Interests  
 - 🏆 Competitive Programming & Algorithms  
 - 🌍 Real-world problem solving with tech  
-- 📱 Web and Mobile App Development  
-- ⚡ Open-source contributions  
+- 📱 Web App Development  
 
 ## 📫 Connect With Me  
 - 💼 [LinkedIn](https://www.linkedin.com/in/aditya-sah-1932a7284/)  

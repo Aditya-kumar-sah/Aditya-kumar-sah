@@ -52,12 +52,12 @@
 
 <p align="center">
   <!-- LinkedIn -->
-  <a href="https://www.linkedin.com/in/aditya-sah-1932a7284/" target="_blank">
+  <a href="https://www.linkedin.com/in/aditya-sah-1932a7284/" target="_blank" style="margin:20px;">
     <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" width="50" height="50"  alt="LinkedIn">
   </a>
 
   <!-- Gmail -->
-  <a href="mailto:adityasaah932@gmail.com">
+  <a href="mailto:adityasaah932@gmail.com" style="margin:20px;">
     <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Gmail_icon_%282020%29.svg/1280px-Gmail_icon_%282020%29.svg.png" width="50" height="50" 
          alt="Gmail">
   </a>

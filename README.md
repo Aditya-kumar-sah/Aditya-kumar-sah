@@ -60,7 +60,7 @@
             overflow:hidden;transition:all 0.3s ease;vertical-align:middle;">
     <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png"
          alt="LinkedIn"
-         style="width:100%;height:100%;object-fit:cover;padding:10px;border-radius:50%;">
+         style="width:50;height:50;object-fit:cover;padding:10px;border-radius:50%;">
   </a>
 
   <!-- Gmail -->
@@ -70,7 +70,7 @@
             overflow:hidden;transition:all 0.3s ease;vertical-align:middle;">
     <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Gmail_icon_%282020%29.svg/1280px-Gmail_icon_%282020%29.svg.png"
          alt="Gmail"
-         style="width:100%;height:100%;object-fit:cover;padding:10px;border-radius:50%;">
+         style="width:50;height:50;object-fit:cover;padding:10px;border-radius:50%;">
   </a>
 </p>
 

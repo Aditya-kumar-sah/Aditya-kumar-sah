@@ -73,7 +73,7 @@
 
   <!-- CodeChef -->
   <a href="https://www.codechef.com/users/adityasaah932" target="_blank">
-    <img src="./codechef.png" width="40" height="40" alt="CodeChef">
+    <img src="./codechef.jpg" width="40" height="40" alt="CodeChef">
   </a>
 
 </p>

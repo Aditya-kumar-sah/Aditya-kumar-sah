@@ -1,6 +1,6 @@
-# Hi there, I'm Aditya Kumar Sah 👋  
+<p align="center">Hi there, I'm Aditya Kumar Sah 👋</p>  
 
-Welcome to my GitHub profile! 🚀  
+<p align="center">Welcome to my GitHub profile! 🚀</p>  
 
 ## 👨‍💻 About Me  
 - 🎓 B.Tech student in Electrical Engineering at NIT Raipur  

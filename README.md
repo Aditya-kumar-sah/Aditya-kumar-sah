@@ -49,6 +49,7 @@
 ---
 
 ## 📫 Connect With Me  
+
 <p align="center">
 
   <!-- LinkedIn -->
@@ -56,20 +57,28 @@
     <img src="./linkedin.webp" width="40" height="40" alt="LinkedIn">
   </a>
 
+  &nbsp;&nbsp;&nbsp;&nbsp;
+
   <!-- Gmail -->
   <a href="mailto:adityasaah932@gmail.com">
     <img src="./gmail.webp" width="40" height="40" alt="Gmail">
   </a>
+
+  &nbsp;&nbsp;&nbsp;&nbsp;
 
   <!-- LeetCode -->
   <a href="https://leetcode.com/u/Aditya_Kumar_Sah/" target="_blank">
     <img src="./leetcode.png" width="40" height="40" alt="LeetCode">
   </a>
 
+  &nbsp;&nbsp;&nbsp;&nbsp;
+
   <!-- Codeforces -->
   <a href="https://codeforces.com/profile/adityasaah" target="_blank">
     <img src="./codeforces.png" width="40" height="40" alt="Codeforces">
   </a>
+
+  &nbsp;&nbsp;&nbsp;&nbsp;
 
   <!-- CodeChef -->
   <a href="https://www.codechef.com/users/adityasaah932" target="_blank">
@@ -77,6 +86,7 @@
   </a>
 
 </p>
+
 
 
 

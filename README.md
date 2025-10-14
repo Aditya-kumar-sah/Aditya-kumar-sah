@@ -52,7 +52,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/aditya-sah-1932a7284/" target="_blank">
-    <img width="90" height="50" src="https://www.logo.wine/a/logo/LinkedIn/LinkedIn-Icon-Logo.wine.svg"/>
+    <img width="50" height="50" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF6H4qidVEtkOuqkaQ1t-OvxUmYGK_s3lOyQ&s"/>
   </a>
   <a href="mailto:adityasaah932@gmail.com">
     <img width="50" height="50" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Gmail_icon_%282020%29.svg/1280px-Gmail_icon_%282020%29.svg.png"/>

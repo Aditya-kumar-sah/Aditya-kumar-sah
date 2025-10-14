@@ -50,7 +50,7 @@
 
 ## 📫 Connect With Me  
 
-<p align="center">
+<p align="center" style="display: flex; justify-content: space-between; align-items: center;">
   <!-- LinkedIn -->
   <a href="https://www.linkedin.com/in/aditya-sah-1932a7284/" target="_blank" style="margin:20px;">
     <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" width="50" height="50"  alt="LinkedIn">

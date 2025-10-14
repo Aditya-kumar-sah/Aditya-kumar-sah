@@ -50,15 +50,15 @@
 
 ## 📫 Connect With Me  
 
-<p align="center" style="margin-top: 15px;">
+<p align="center">
   <!-- LinkedIn -->
   <a href="https://www.linkedin.com/in/aditya-sah-1932a7284/" target="_blank">
-    <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn">
+    <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" width="50" height="50"  alt="LinkedIn">
   </a>
 
   <!-- Gmail -->
   <a href="mailto:adityasaah932@gmail.com">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Gmail_icon_%282020%29.svg/1280px-Gmail_icon_%282020%29.svg.png"
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Gmail_icon_%282020%29.svg/1280px-Gmail_icon_%282020%29.svg.png" width="50" height="50" 
          alt="Gmail">
   </a>
 </p>

@@ -57,8 +57,7 @@
             background:rgba(10,102,194,0.1);box-shadow:0 0 2px rgba(10,102,194,0.4);
             overflow:hidden;vertical-align:middle;">
     <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png"
-         alt="LinkedIn"
-         style="width:100%;height:100%;object-fit:cover;padding:2px;border-radius:50%;">
+         alt="LinkedIn">
   </a>
 
   <!-- Gmail -->
@@ -67,8 +66,7 @@
             background:rgba(219,68,55,0.1);box-shadow:0 0 2px rgba(219,68,55,0.4);
             overflow:hidden;vertical-align:middle;">
     <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Gmail_icon_%282020%29.svg/1280px-Gmail_icon_%282020%29.svg.png"
-         alt="Gmail"
-         style="width:100%;height:100%;object-fit:cover;padding:2px;border-radius:50%;">
+         alt="Gmail">
   </a>
 </p>
 

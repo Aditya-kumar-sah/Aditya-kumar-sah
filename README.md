@@ -50,18 +50,55 @@
 
 ## 📫 Connect With Me  
 
-<p align="center" style="display: flex; justify-content: space-between; align-items: center;">
+<p align="center" style="display: flex; justify-content: center; align-items: center; gap: 25px; flex-wrap: wrap; margin-top: 10px;">
+
   <!-- LinkedIn -->
-  <a href="https://www.linkedin.com/in/aditya-sah-1932a7284/" target="_blank" style="margin:20px;">
-    <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" width="50" height="50"  alt="LinkedIn">
+  <a href="https://www.linkedin.com/in/aditya-sah-1932a7284/" target="_blank"
+     style="display:inline-block;width:40px;height:40px;border-radius:50%;
+            overflow:hidden;box-shadow:0 0 5px rgba(10,102,194,0.3);">
+    <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" 
+         alt="LinkedIn"
+         style="width:100%;height:100%;object-fit:cover;padding:5px;border-radius:50%;">
   </a>
 
   <!-- Gmail -->
-  <a href="mailto:adityasaah932@gmail.com" style="margin:20px;">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Gmail_icon_%282020%29.svg/1280px-Gmail_icon_%282020%29.svg.png" width="50" height="50" 
-         alt="Gmail">
+  <a href="mailto:adityasaah932@gmail.com"
+     style="display:inline-block;width:40px;height:40px;border-radius:50%;
+            overflow:hidden;box-shadow:0 0 5px rgba(219,68,55,0.3);">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Gmail_icon_%282020%29.svg/1280px-Gmail_icon_%282020%29.svg.png"
+         alt="Gmail"
+         style="width:100%;height:100%;object-fit:cover;padding:5px;border-radius:50%;">
   </a>
+
+  <!-- LeetCode -->
+  <a href="https://leetcode.com/aditya_sah/" target="_blank"
+     style="display:inline-block;width:40px;height:40px;border-radius:50%;
+            overflow:hidden;box-shadow:0 0 5px rgba(255,153,0,0.4);">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png"
+         alt="LeetCode"
+         style="width:100%;height:100%;object-fit:cover;padding:5px;border-radius:50%;">
+  </a>
+
+  <!-- Codeforces -->
+  <a href="https://codeforces.com/profile/aditya_sah" target="_blank"
+     style="display:inline-block;width:40px;height:40px;border-radius:50%;
+            overflow:hidden;box-shadow:0 0 5px rgba(0,123,255,0.4);background:white;">
+    <img src="https://cdn.iconscout.com/icon/free/png-256/free-code-forces-3628695-3029920.png"
+         alt="Codeforces"
+         style="width:100%;height:100%;object-fit:cover;padding:5px;border-radius:50%;">
+  </a>
+
+  <!-- CodeChef -->
+  <a href="https://www.codechef.com/users/aditya_sah" target="_blank"
+     style="display:inline-block;width:40px;height:40px;border-radius:50%;
+            overflow:hidden;box-shadow:0 0 5px rgba(90,56,34,0.4);background:white;">
+    <img src="https://cdn.codechef.com/sites/default/files/uploads/pictures/5b733ad5981b3e2cf58df97b6e2b4a15.png"
+         alt="CodeChef"
+         style="width:100%;height:100%;object-fit:cover;padding:5px;border-radius:50%;">
+  </a>
+
 </p>
+
 
 
 ---

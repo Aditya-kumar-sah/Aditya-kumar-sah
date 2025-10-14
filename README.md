@@ -15,9 +15,9 @@
 ## 🔥 What I Do  
 
 - ✨ Solve problems on:
-  - **LeetCode Knight** (Max Rating: 2006)  
-  - **Codeforces Specialist** (Max Rating: 1405)  
-  - **CodeChef 4 star** (Max Rating: 1825)
+  - **LeetCode** (Knight, Max Rating: 2006)  
+  - **Codeforces** (Specialist, Max Rating: 1405)  
+  - **CodeChef** (4 star, Max Rating: 1825)
 - 🛠️ Build and deploy web apps using **MERN Stack**, **Firebase**, and **Cloud Services**  
 - 📊 Explore algorithms, optimization, and efficient coding  
 - 🌱 Continuously learning new technologies to expand my skill set  
@@ -27,8 +27,10 @@
 ## 🚀 Tech Stack  
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="50" height="50" alt="C++"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="50" height="50" alt="JavaScript"/>
+  <img src="https://i.pinimg.com/originals/a2/dc/32/a2dc3249364449a49f01a6275d277b8c.jpg" width="50" height="50" alt="C++"/>
+  <img src="https://p1.hiclipart.com/preview/501/968/999/plex-html5-icon-png-icon-thumbnail.jpg" width="50" height="50" alt="HTML"/>
+  <img src="https://cdn.iconscout.com/icon/free/png-256/free-css3-icon-svg-download-png-1175237.png" width="50" height="50" alt="CSS"/>
+  <img src="https://icon2.cleanpng.com/20180810/ekz/11448a7a96ee808a3cdbaf0df9570976.webp" width="50" height="50" alt="JavaScript"/>
   <img src="https://cdn.worldvectorlogo.com/logos/react-1.svg" width="50" height="50" alt="React"/>
   <img src="https://cdn4.iconfinder.com/data/icons/logos-3/454/nodejs-new-pantone-white-512.png" width="50" height="50" alt="Node.js"/>
   <img src="https://www.pngfind.com/pngs/m/136-1363736_express-js-icon-png-transparent-png.png" width="50" height="50" alt="Express.js"/>
@@ -52,10 +54,10 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/aditya-sah-1932a7284/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077b5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBVyPc4OtoJtzbBxeQVvB1qZjyZc8JgHLtBQ&s"/>
   </a>
   <a href="mailto:adityasaah932@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-d14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Gmail_icon_%282020%29.svg/1280px-Gmail_icon_%282020%29.svg.png"/>
   </a>
 </p>
 

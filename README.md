@@ -50,14 +50,26 @@
 
 ## 📫 Connect With Me  
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/aditya-sah-1932a7284/" target="_blank">
-    <img width="50" height="50" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF6H4qidVEtkOuqkaQ1t-OvxUmYGK_s3lOyQ&s"/>
+<p align="center" style="margin-top: 20px;">
+  <a href="https://www.linkedin.com/in/aditya-sah-1932a7284/" target="_blank" 
+     style="display:inline-block;width:60px;height:60px;margin:10px;border-radius:50%;
+            background:rgba(255,255,255,0.1);box-shadow:0 0 10px rgba(255,255,255,0.2);
+            overflow:hidden;transition:transform 0.3s ease;">
+    <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" 
+         alt="LinkedIn" 
+         style="width:100%;height:100%;object-fit:cover;padding:8px;border-radius:50%;">
   </a>
-  <a href="mailto:adityasaah932@gmail.com">
-    <img width="50" height="50" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Gmail_icon_%282020%29.svg/1280px-Gmail_icon_%282020%29.svg.png"/>
+
+  <a href="mailto:adityasaah932@gmail.com" 
+     style="display:inline-block;width:60px;height:60px;margin:10px;border-radius:50%;
+            background:rgba(255,255,255,0.1);box-shadow:0 0 10px rgba(255,255,255,0.2);
+            overflow:hidden;transition:transform 0.3s ease;">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Gmail_icon_%282020%29.svg/1280px-Gmail_icon_%282020%29.svg.png" 
+         alt="Gmail" 
+         style="width:100%;height:100%;object-fit:cover;padding:8px;border-radius:50%;">
   </a>
 </p>
+
 
 ---
 

@@ -47,38 +47,31 @@
 - 📱 Web App Development  
 
 ---
-## 📫 Connect With Me  
-
 <p align="center">
-  <!-- LinkedIn -->
   <a href="https://www.linkedin.com/in/aditya-sah-1932a7284/" target="_blank">
-    <img src="./linkedin.webp" width="40" height="40" alt="LinkedIn" style="margin: 0 10px;">
+    <img src="./linkedin.webp" width="40" height="40" alt="LinkedIn">
   </a>
+  &nbsp;&nbsp;&nbsp;&nbsp; <!-- change number to increase/decrease gap -->
 
-  <!-- Gmail -->
   <a href="mailto:adityasaah932@gmail.com">
-    <img src="./gmail.webp" width="40" height="40" alt="Gmail" style="margin: 0 10px;">
+    <img src="./gmail.webp" width="40" height="40" alt="Gmail">
   </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
 
-  <!-- LeetCode -->
   <a href="https://leetcode.com/u/Aditya_Kumar_Sah/" target="_blank">
-    <img src="./leetcode.png" width="40" height="40" alt="LeetCode" style="margin: 0 10px;">
+    <img src="./leetcode.png" width="40" height="40" alt="LeetCode">
   </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
 
-  <!-- Codeforces -->
   <a href="https://codeforces.com/profile/adityasaah" target="_blank">
-    <img src="./codeforces.png" width="40" height="40" alt="Codeforces" style="margin: 0 10px;">
+    <img src="./codeforces.png" width="40" height="40" alt="Codeforces">
   </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
 
-  <!-- CodeChef -->
   <a href="https://www.codechef.com/users/adityasaah932" target="_blank">
-    <img src="./codechef.jpg" width="40" height="40" alt="CodeChef" style="margin: 0 10px;">
+    <img src="./codechef.jpg" width="40" height="40" alt="CodeChef">
   </a>
 </p>
-
-
-
-
 
 
 ---

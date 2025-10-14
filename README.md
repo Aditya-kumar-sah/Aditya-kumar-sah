@@ -36,8 +36,6 @@
   <img src="https://www.pngfind.com/pngs/m/136-1363736_express-js-icon-png-transparent-png.png" width="50" height="50" alt="Express.js"/>
   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiBF3Y9fCMAXThIDtSvY1BBw42OUAe5JMwww&s" width="50" height="50" alt="MongoDB"/>
   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJp2aVq2_yL4lgoL4qbiVocx7nuwpb8DkRVA&s" width="50" height="50" alt="SQL"/>
-  <img src="https://git-scm.com/images/logos/downloads/Git-Icon-Black.png" width="50" height="50" alt="Git"/>
-  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnN1uPHhpfSOZUr5bt8ISb6nTfB0eLDdTQ1Q&s" width="50" height="50" alt="GitHub"/>
 </p>
 
 ---
@@ -54,10 +52,10 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/aditya-sah-1932a7284/" target="_blank">
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBVyPc4OtoJtzbBxeQVvB1qZjyZc8JgHLtBQ&s"/>
+    <img width="90" height="50" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBVyPc4OtoJtzbBxeQVvB1qZjyZc8JgHLtBQ&s"/>
   </a>
   <a href="mailto:adityasaah932@gmail.com">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Gmail_icon_%282020%29.svg/1280px-Gmail_icon_%282020%29.svg.png"/>
+    <img width="50" height="50" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Gmail_icon_%282020%29.svg/1280px-Gmail_icon_%282020%29.svg.png"/>
   </a>
 </p>
 

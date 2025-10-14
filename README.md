@@ -29,13 +29,13 @@
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="50" height="50" alt="C++"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="50" height="50" alt="JavaScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="50" height="50" alt="React"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="50" height="50" alt="Node.js"/>
+  <img src="https://cdn.worldvectorlogo.com/logos/react-1.svg" width="50" height="50" alt="React"/>
+  <img src="https://cdn4.iconfinder.com/data/icons/logos-3/454/nodejs-new-pantone-white-512.png" width="50" height="50" alt="Node.js"/>
   <img src="https://www.pngfind.com/pngs/m/136-1363736_express-js-icon-png-transparent-png.png" width="50" height="50" alt="Express.js"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="50" height="50" alt="MongoDB"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="50" height="50" alt="SQL"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="50" height="50" alt="Git"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="50" height="50" alt="GitHub"/>
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiBF3Y9fCMAXThIDtSvY1BBw42OUAe5JMwww&s" width="50" height="50" alt="MongoDB"/>
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJp2aVq2_yL4lgoL4qbiVocx7nuwpb8DkRVA&s" width="50" height="50" alt="SQL"/>
+  <img src="https://git-scm.com/images/logos/downloads/Git-Icon-Black.png" width="50" height="50" alt="Git"/>
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnN1uPHhpfSOZUr5bt8ISb6nTfB0eLDdTQ1Q&s" width="50" height="50" alt="GitHub"/>
 </p>
 
 ---

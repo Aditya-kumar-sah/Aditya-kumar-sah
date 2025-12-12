@@ -53,22 +53,22 @@
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp; <!-- change number to increase/decrease gap -->
 
-  <a href="mailto:adityasaah932@gmail.com" style="border: 0;">
+  <a href="mailto:adityasaah932@gmail.com" style="text-decoration: none;">
     <img src="./gmail.webp" width="40" height="40" alt="Gmail">
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
 
-  <a href="https://leetcode.com/u/Aditya_Kumar_Sah/" target="_blank" style="border: 0;">
+  <a href="https://leetcode.com/u/Aditya_Kumar_Sah/" target="_blank" style="text-decoration: none;">
     <img src="./leetcode.png" width="40" height="40" alt="LeetCode">
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
 
-  <a href="https://codeforces.com/profile/adityasaah" target="_blank" style="border: 0;">
+  <a href="https://codeforces.com/profile/adityasaah" target="_blank" style="text-decoration: none;">
     <img src="./codeforces.png" width="40" height="40" alt="Codeforces">
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
 
-  <a href="https://www.codechef.com/users/adityasaah932" target="_blank" style="border: 0;">
+  <a href="https://www.codechef.com/users/adityasaah932" target="_blank" style="text-decoration: none;">
     <img src="./codechef.jpg" width="40" height="40" alt="CodeChef">
   </a>
 </p>
